@@ -1,0 +1,27 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 500 180">
+
+  <rect width="500" height="180" fill="#080808"/>
+
+  <path d="M35 85 Q45 15 145 20"
+        fill="none" stroke="#D4AF37"
+        stroke-width="7"/>
+
+  <text x="55" y="105"
+        font-family="Arial"
+        font-size="100"
+        font-weight="bold"
+        fill="#D4AF37">ZGN</text>
+
+  <rect x="340" y="12" width="15" height="15" fill="#D4AF37"/>
+  <rect x="360" y="32" width="15" height="15" fill="#D4AF37"/>
+  <rect x="380" y="12" width="15" height="15" fill="#D4AF37"/>
+
+  <text x="65" y="145"
+        font-family="Arial"
+        font-size="28"
+        letter-spacing="5"
+        fill="white">TECHNOLOGIES</text>
+
+</svg>

@@ -1,0 +1,833 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    line-height: 1.7;
+}
+
+/* MENU */
+
+header {
+    background: #111111;
+    padding: 22px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    border-bottom: 2px solid #d4af37;
+}
+
+.logo {
+    color: #d4af37;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #d4af37;
+}
+
+/* ACCUEIL */
+
+.hero {
+    text-align: center;
+    padding: 110px 20px;
+    background: linear-gradient(135deg, #111111, #252015);
+}
+
+.hero h1 {
+    color: #d4af37;
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    max-width: 750px;
+    margin: 0 auto 30px;
+    color: #dddddd;
+}
+
+.bouton {
+    display: inline-block;
+    background: #d4af37;
+    color: #080808;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* SERVICES */
+
+#services {
+    padding: 70px 7%;
+    text-align: center;
+}
+
+h2 {
+    color: #d4af37;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+
+.carte {
+    background: #151515;
+    border: 1px solid #8c7225;
+    padding: 30px 20px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-7px);
+    border-color: #ffd700;
+}
+
+.carte h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* FONDATEUR */
+
+.fondateur {
+    background: #121212;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.fondateur h3 {
+    color: #d4af37;
+    margin-bottom: 15px;
+}
+
+/* CONTACT */
+
+#contact {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+/* PIED DE PAGE */
+
+footer {
+    background: #111111;
+    border-top: 2px solid #d4af37;
+    text-align: center;
+    padding: 25px;
+    color: #d4af37;
+}
+
+/* TELEPHONES */
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+
+    .hero h1 {
+        font-size: 29px;
+    }
+}
+@media (max-width: 750px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+}
+.logo img {
+    width: 190px;
+    height: auto;
+    display: block;
+}
+.logo-img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* EN-TETE ZGN TECHNOLOGIES */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #080808;
+    border-bottom: 2px solid #D4AF37;
+}
+
+.logo-img {
+    width: 150px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+header nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+header nav a:hover {
+    color: #D4AF37;
+}
+.logo-img {
+    width: 180px;
+    height: auto;
+    display: block;
+    object-fit: contain;
+}
+
+/* ===== AMELIORATION DU DESIGN ZGN ===== */
+
+/* Défilement fluide */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Apparence générale */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #080808;
+    color: white;
+}
+
+/* En-tête */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background: #111;
+    border-bottom: 2px solid #D4AF37;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* Logo */
+.logo-img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Menu de navigation */
+nav {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #D4AF37;
+}
+
+/* Section d'accueil */
+.hero {
+    text-align: center;
+    padding: 100px 20px;
+    background: linear-gradient(135deg, #171717, #080808);
+}
+
+.hero h1 {
+    color: #D4AF37;
+    font-size: 38px;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+/* Boutons */
+.bouton {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 30px;
+    background: #D4AF37;
+    color: #111;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+/* Services */
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 30px 5%;
+}
+
+.service-card {
+    background: #191919;
+    border: 1px solid #D4AF37;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    background: #252525;
+    box-shadow: 0 5px 20px #D4AF3740;
+}
+
+.service-card h3 {
+    color: #D4AF37;
+}
+
+/* Titres des sections */
+section h2 {
+    color: #D4AF37;
+    text-align: center;
+}
+
+/* Adaptation aux téléphones */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+}
+
+/* Images des services ZGN */
+
+.service-card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: 0.4s;
+}
+
+.service-card:hover img {
+    transform: scale(1.04);
+}
+.carte img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    transition: 0.4s;
+}
+
+.carte:hover img {
+    transform: scale(1.04);
+}
+/* SECTION FONDATEUR */
+
+#fondateur {
+    padding: 70px 8%;
+    background: #080808;
+    color: white;
+    text-align: center;
+}
+
+#fondateur h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+.fondateur-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.fondateur-photo img {
+    width: 250px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 15px;
+    border: 2px solid #D4AF37;
+}
+
+.fondateur-texte {
+    max-width: 550px;
+    text-align: left;
+}
+
+.fondateur-texte h3 {
+    color: #D4AF37;
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.fondateur-texte p {
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+/* SECTION CONTACT */
+
+#contact {
+    padding: 70px 8%;
+    background: #101010;
+    color: white;
+    text-align: center;
+}
+
+#contact h2 {
+    color: #D4AF37;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-intro {
+    margin-bottom: 40px;
+    line-height: 1.7;
+}
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    flex-wrap: wrap;
+    text-align: left;
+}
+
+.contact-info,
+.contact-form {
+    flex: 1;
+    min-width: 280px;
+}
+
+.contact-info h3 {
+    color: #D4AF37;
+    margin-bottom: 25px;
+}
+
+.contact-info p {
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 15px;
+    border: 1px solid #D4AF37;
+    border-radius: 6px;
+    background: #202020;
+    color: white;
+    font-size: 15px;
+}
+
+.contact-form button {
+    padding: 15px;
+    background: #D4AF37;
+    color: black;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background: #f0cf55;
+}
+/* PIED DE PAGE */
+
+.footer {
+    background: #050505;
+    color: white;
+    padding: 50px 8% 20px;
+    border-top: 2px solid #D4AF37;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+.footer-logo img {
+    width: 150px;
+    margin-bottom: 15px;
+}
+
+.footer-logo p {
+    color: #ccc;
+}
+
+.footer h3 {
+    color: #D4AF37;
+    margin-bottom: 20px;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #D4AF37;
+}
+
+.footer-services p {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+.footer-bottom {
+    text-align: center;
+    border-top: 1px solid #333;
+    margin-top: 40px;
+    padding-top: 20px;
+    color: #aaa;
+    font-size: 14px;
+}
+/* =================================
+   RESPONSIVE DESIGN
+   ZGN TECHNOLOGIES
+================================= */
+
+/* TABLETTES */
+
+@media screen and (max-width: 900px) {
+
+    header {
+        padding: 15px 4%;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .fondateur-container {
+        flex-direction: column;
+    }
+
+}
+
+/* TELEPHONES */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        overflow-x: hidden;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    header nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    header nav a {
+        font-size: 14px;
+    }
+
+    .logo-img {
+        width: 120px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+
+    .carte {
+        width: 100%;
+    }
+
+    #fondateur {
+        padding: 50px 20px;
+    }
+
+    .fondateur-photo img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .fondateur-texte {
+        text-align: center;
+    }
+
+    #contact {
+        padding: 50px 20px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-links {
+        align-items: center;
+    }
+
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+@media screen and (max-width: 900px) {
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .services-container {
+        grid-template-columns: 1fr;
+    }
+
+    .carte {
+        width: 100%;
+    }
+
+    section {
+        padding: 40px 15px;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+}
+
+/* ===== ANIMATIONS ZGN TECHNOLOGIES ===== */
+
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animation de l'accueil */
+
+.hero {
+    animation: apparition 1s ease;
+}
+
+/* Animation des cartes */
+
+.carte {
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.carte:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px #D4AF3740;
+}
+
+/* Animation des boutons */
+
+.bouton {
+    transition: all 0.3s ease;
+}
+
+.bouton:hover {
+    transform: scale(1.05);
+}
+
+/* Animation du logo */
+
+.logo-img {
+    transition: transform 0.4s ease;
+}
+
+.logo-img:hover {
+    transform: scale(1.05);
+}
+/* Images de la galerie */
+
+#realisations .carte img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* ===== STYLE DE LA GALERIE ZGN ===== */
+
+#realisations .carte img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    transition: transform 0.4s ease;
+}
+
+#realisations .carte:hover img {
+    transform: scale(1.04);
+}
+
+#realisations .carte {
+    overflow: hidden;
+}
+
+/* ===== NAVIGATION FLUIDE ZGN ===== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Éviter que le menu cache les titres */
+
+section {
+    scroll-margin-top: 90px;
+}
